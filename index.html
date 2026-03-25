@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Carmen - ¡Felicidades!</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for 8-bit / Minecraft style font -->
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background dirt texture wrapper -->
+    <div class="mc-background"></div>
+
+    <div class="container">
+        <h1 class="mc-title">¡Para Carmen!</h1>
+        <p class="mc-subtitle">(Toca el sobre para abrirlo)</p>
+        
+        <!-- Interactive Envelope -->
+        <div class="envelope-wrapper" id="envelope-wrapper">
+            <div class="envelope">
+                <div class="flap top-flap"></div>
+                <div class="flap left-flap"></div>
+                <div class="flap right-flap"></div>
+                <div class="flap bottom-flap"></div>
+                
+                <!-- The Letter inside -->
+                <div class="letter" id="letter">
+                    <p class="message">felicidades nigga te quiero mucho UNC 👵</p>
+                </div>
+            </div>
+            
+            <!-- Side Photos -->
+            <img src="foto1.jpg" alt="Foto 1" class="side-photo left-photo" id="photo1" onerror="this.src='https://via.placeholder.com/200?text=Falta+foto1.jpg'">
+            <img src="foto2.jpg" alt="Foto 2" class="side-photo right-photo" id="photo2" onerror="this.src='https://via.placeholder.com/200?text=Falta+foto2.jpg'">
+        </div>
+    </div>
+
+    <!-- Balloon layer -->
+    <div id="balloon-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
